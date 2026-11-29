@@ -114,7 +114,7 @@ You need RobotStudio 2025.5 or compatible, with RobotWare 7.21.
 **Option B · Project folders**
 
 1. Clone the repository, or download it as a ZIP, into a short path such as
-   `C:\RS\robotstudio-irb6700`. Keep the repository folder path under 75 characters.
+   `C:\RS\industrial-robotics`. Keep the repository folder path under 75 characters.
 2. Open one of these files:
    - `projects\Soldadura\Lab3.rsproj`
    - `projects\Soldadura2\Lab3.rsproj`
