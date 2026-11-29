@@ -1,0 +1,52 @@
+>>SYSTEM_ID:
+VIRTUAL_CONTROLLER
+
+>>PRODUCTS_ID:
+RobotOS Version: 18.1.0
+RobotControl Version: 7.21.0
+FlexPendantSoftwareUpdate Version: 1.22.0
+Robots Version: 1.21.0
+
+  RobotControl Base
+  English
+  3120-1 FlexPendant Limited App Package
+  3120-2 FlexPendant Essential App Package
+  3151-1 FlexPendant Program Package
+  3114-1 Multitasking
+  V250XT
+  V250XT Type B
+  System without axis computer
+  Main computer M28.04
+  E8 (High Power)
+  ADU in position 1
+  ADU in position 2
+  ADU in position 3
+  Motor Commutation
+  Service Info System
+  Axis Calibration
+  Pendulum Calibration
+  FlexPendant App Package
+  Robots Base
+  IRB 6700-200/2.60
+
+>>HOME:
+All public files and directories
+
+>>SYSPAR:
+SYS.cfg
+SIO.cfg
+PROC.cfg
+MMC.cfg
+MOC.cfg
+EIO.cfg
+
+
+>>TASK1: (T_ROB1,,)
+PROGMOD/ModPickPlace2Cintas.modx @ 
+PROGMOD/CalibData.modx @ 
+
+>>TASK2: (T_Aux,,)
+PROGMOD/ModuleMain.modx @ 
+
+
+>>EOF:

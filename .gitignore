@@ -1,0 +1,6 @@
+# Rebuilt by RobotStudio when a project is opened, and over GitHub's 100 MB file limit
+Virtual Controllers/
+# local files
+*.rsautosave
+*.lnk
+~$*

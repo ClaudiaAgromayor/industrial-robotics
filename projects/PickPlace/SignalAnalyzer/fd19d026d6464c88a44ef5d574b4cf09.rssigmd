@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Metadata Version="1">
+  <Id>fd19d026d6464c88a44ef5d574b4cf09</Id>
+  <Name>Recording-2</Name>
+  <EventCount>1</EventCount>
+  <StartedUtc>2026-09-25T14:15:39.8580711Z</StartedUtc>
+  <EndedUtc>2026-09-25T14:17:28.6861062Z</EndedUtc>
+  <TotalTime>0</TotalTime>
+  <Signals />
+  <Sources>
+    <Source type="Station" id="{26fa6c05-dc40-4fce-865f-a73c87d13607}" displayName="PickPlace" />
+  </Sources>
+</Metadata>

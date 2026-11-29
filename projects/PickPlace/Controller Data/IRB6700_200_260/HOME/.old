@@ -1,0 +1,27 @@
+MODULE Module1
+    PERS tooldata tPinza:=[TRUE,[[0,0,480],[1,0,0,0]],[40,[0,0,150],[1,0,0,0],0,0,0]];
+    !***********************************************************
+    !
+    ! Module:  Module1
+    !
+    ! Description:
+    !   <Insert description here>
+    !
+    ! Author: danie
+    !
+    ! Version: 1.0
+    !
+    !***********************************************************
+    
+    
+    !***********************************************************
+    !
+    ! Procedure main
+    !
+    !   This is the entry point of your program
+    !
+    !***********************************************************
+    PROC main()
+        !Add your code here
+    ENDPROC
+ENDMODULE
