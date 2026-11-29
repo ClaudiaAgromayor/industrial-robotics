@@ -1,4 +1,4 @@
-# Welding and pick-and-place with an ABB IRB 6700
+# Industrial Robotics
 
 Four simulated scenarios in **ABB RobotStudio 2025.5** (RobotWare 7.21) for an
 **IRB 6700-200/2.60**: RAPID programs, custom tools, work objects, digital I/O,
